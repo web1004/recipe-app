@@ -1,0 +1,7 @@
+# Claude Code 설정
+.mcp.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
